@@ -6,7 +6,7 @@
 
 ## Olá!!
 
-Sou o **Paulo**, desenvolvedor júnior com **180h+ de prática em Desenvolvimento Web**.
+Me chamo **Paulo**, um desenvolvedor júnior com **180h+ de prática em Desenvolvimento Web**.
 
 Minha experiência maior é com **JavaScript, TypeScript, HTML, CSS, Rust, Next.js e Node.js**, e tenho fundamentos em **Python, C# e MySQL**.
 
