@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:db2777&height=180&section=header&text=Sergio&fontColor=ffffff&fontSize=60&desc=dev%20web%20jr&descAlignY=70" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:db2777&height=180&section=header&text=Paulo&fontColor=ffffff&fontSize=60&desc=dev%20web%20jr&descAlignY=70" width="100%"/>
 
 `dev jr` , `full stack em formação` , `rustacean`
 
