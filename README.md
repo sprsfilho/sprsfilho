@@ -27,8 +27,9 @@ Atualmente estou construindo projetos que unem **Rust no backend** com frontend 
 ## Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sprsfilho&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sprsfilho&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="./profile/stats.svg" />
+  <img height="165" src="./profile/top-langs.svg" />
+    <img src="./profile/rust-task.svg" />
 </p>
 
 ### ⭐ Projetos em destaque
