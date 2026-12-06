@@ -4,7 +4,7 @@
 
 ---
 
-## Olá!!
+## 
 
 Me chamo **Paulo**, um desenvolvedor júnior com **180h+ de prática em Desenvolvimento Web**.
 
