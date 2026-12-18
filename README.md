@@ -1,4 +1,4 @@
-<img src="./profile/banner.svg" width="100%" />
+<img src="https://github.com/sprsfilho/sprsfilho/raw/HEAD/profile/banner.svg" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=600&lines=%3E+inicializando+neural+link...;%3E+JS+%7C+TS+%7C+Rust+%7C+Next+%7C+Node;%3E+wake+up%2C+samurai." />
